@@ -5,3 +5,7 @@ def collapse_spaces(text):
 
 def word_count(text):
     return len(text.split())
+
+
+def normalize(text):
+    return " ".join(text.split())
